@@ -211,7 +211,7 @@ $userName = $isLoggedIn ? ($_SESSION['user_name'] ?? '') : '';
     <header class="header">
         <div class="container">
             <div class="header-content">
-                <img src="assets/images/logolaranja.png" alt="Klube Cash" class="logo">
+                <img src="assets/images/logolaranja.png?v=20261129" alt="Klube Cash" class="logo">
                 <a href="<?php echo SITE_URL; ?>" class="back-btn">
                     ← Voltar ao Site
                 </a>

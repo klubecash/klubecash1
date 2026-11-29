@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { LOGO_LARANJA } from "@/lib/brand";
 import Link from "next/link";
 import { CheckCircle2, LoaderCircle, LockKeyhole, LogIn, MessageCircle, ShieldCheck, Store } from "lucide-react";
 import { useEffect, useState } from "react";
@@ -70,7 +71,7 @@ export default function WhatsAppAuthorization({ token }: { token: string }) {
     <main className={styles.page}>
       <section className={styles.card} aria-live="polite">
         <Link href="/" className={styles.brand} aria-label="Voltar para KlubeCash">
-          <Image src="/assets/images/logolaranja.png" alt="KlubeCash" width={210} height={81} unoptimized priority />
+          <Image src={LOGO_LARANJA} alt="KlubeCash" width={210} height={74} unoptimized priority />
         </Link>
 
         {result ? (

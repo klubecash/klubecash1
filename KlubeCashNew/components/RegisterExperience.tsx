@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { LOGO_LARANJA, LOGO_BRANCO, LOGO_LARGURA, LOGO_ALTURA } from "@/lib/brand";
 import Link from "next/link";
 import { FormEvent, useEffect, useMemo, useRef, useState } from "react";
 import styles from "@/app/registro/register.module.css";
@@ -229,7 +230,7 @@ export default function RegisterExperience({ initialError, initialSuccess }: Reg
 
       <header className={styles.topbar}>
         <Link href="/" className={styles.brandLink} aria-label="KlubeCash - página inicial">
-          <Image src="/assets/images/logolaranja.png" alt="KlubeCash" width={991} height={383} unoptimized priority />
+          <Image src={LOGO_LARANJA} alt="KlubeCash" width={LOGO_LARGURA} height={LOGO_ALTURA} unoptimized priority />
         </Link>
         <div className={styles.topbarActions}>
           <Link href="/" className={styles.backLink}>
@@ -341,7 +342,7 @@ export default function RegisterExperience({ initialError, initialSuccess }: Reg
         <aside className={styles.brandPanel}>
           <div className={styles.brandContent}>
             <span className={styles.brandBadge}>SEU GIFTBACK COMEÇA AQUI</span>
-            <Image src="/assets/images/logobranco.png" alt="KlubeCash" className={styles.whiteLogo} width={991} height={383} unoptimized priority />
+            <Image src={LOGO_BRANCO} alt="KlubeCash" className={styles.whiteLogo} width={LOGO_LARGURA} height={LOGO_ALTURA} unoptimized priority />
             <div className={styles.brandCopy}>
               <h2>Comprar bem é receber de volta.</h2>
               <p>Uma conta. Muitas lojas. Mais valor em cada compra.</p>

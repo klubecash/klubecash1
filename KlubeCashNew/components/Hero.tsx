@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { LOGO_BRANCO, LOGO_LARGURA, LOGO_ALTURA } from "@/lib/brand";
 import type { HomeContext } from "@/types/home";
 import { Klubinho } from "./Klubinho";
 
@@ -51,11 +52,11 @@ export function Hero({ authenticated, user, links }: HeroProps) {
             </div>
             <div className="hero-brand-card">
               <Image
-                src="/assets/images/logobranco.png"
+                src={LOGO_BRANCO}
                 alt=""
                 className="hero-brand-logo"
-                width={991}
-                height={383}
+                width={LOGO_LARGURA}
+                height={LOGO_ALTURA}
                 unoptimized
               />
             </div>

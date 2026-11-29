@@ -249,7 +249,7 @@ try {
             <nav class="main-navigation" aria-label="Navegação principal">
                 <!-- Logo -->
                 <a href="<?php echo SITE_URL; ?>" class="brand-logo">
-                    <img src="<?php echo rtrim(SITE_URL, '/'); ?>/assets/images/logolaranja.png" alt="Klube Cash" class="logo-image">
+                    <img src="<?php echo rtrim(SITE_URL, '/'); ?>/assets/images/logolaranja.png?v=20261129" alt="Klube Cash" class="logo-image">
                 </a>
 
                 <!-- Menu Desktop -->
@@ -395,7 +395,7 @@ try {
                             <span class="hero-orbit-dot hero-orbit-dot-three"></span>
                         </div>
                         <div class="hero-brand-card">
-                            <img src="<?php echo rtrim(SITE_URL, '/'); ?>/assets/images/logobranco.png" alt="" class="hero-brand-logo">
+                            <img src="<?php echo rtrim(SITE_URL, '/'); ?>/assets/images/logobranco.png?v=20261129" alt="" class="hero-brand-logo">
                         </div>
                         <div class="hero-data-card hero-data-card-top">
                             <span class="data-dot"></span>

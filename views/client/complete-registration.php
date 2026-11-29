@@ -123,7 +123,7 @@ $e = static fn (string $value): string => htmlspecialchars($value, ENT_QUOTES, '
 </head>
 <body>
     <main class="card">
-        <img class="logo" src="<?php echo rtrim(SITE_URL, '/'); ?>/assets/images/logolaranja.png" alt="Klube Cash" onerror="this.remove()">
+        <img class="logo" src="<?php echo rtrim(SITE_URL, '/'); ?>/assets/images/logolaranja.png?v=20261129" alt="Klube Cash" onerror="this.remove()">
         <h1><?php echo $firstName !== '' ? 'Olá, ' . $e($firstName) . '! ' : ''; ?>Falta só o seu CPF</h1>
         <p>Informe seu CPF para completar o cadastro e liberar seu painel, seu saldo e seus giftbacks.</p>
         <?php if ($error !== ''): ?>
