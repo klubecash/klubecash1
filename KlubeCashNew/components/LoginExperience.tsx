@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { LOGO_LARANJA, LOGO_BRANCO, LOGO_LARGURA, LOGO_ALTURA } from "@/lib/brand";
 import Link from "next/link";
 import { FormEvent, useEffect, useRef, useState } from "react";
 import styles from "@/app/login/login.module.css";
@@ -173,10 +174,10 @@ export default function LoginExperience({
       <header className={styles.topbar}>
         <Link href="/" className={styles.brandLink} aria-label="KlubeCash - página inicial">
           <Image
-            src="/assets/images/logolaranja.png"
+            src={LOGO_LARANJA}
             alt="KlubeCash"
-            width={991}
-            height={383}
+            width={LOGO_LARGURA}
+            height={LOGO_ALTURA}
             unoptimized
             priority
           />
@@ -212,11 +213,11 @@ export default function LoginExperience({
               Acesso seguro
             </span>
             <Image
-              src="/assets/images/logobranco.png"
+              src={LOGO_BRANCO}
               alt="KlubeCash"
               className={styles.whiteLogo}
-              width={991}
-              height={383}
+              width={LOGO_LARGURA}
+              height={LOGO_ALTURA}
               unoptimized
               priority
             />

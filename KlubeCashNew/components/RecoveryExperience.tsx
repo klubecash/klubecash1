@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { LOGO_LARANJA, LOGO_BRANCO, LOGO_LARGURA, LOGO_ALTURA } from "@/lib/brand";
 import Link from "next/link";
 import { FormEvent, useEffect, useMemo, useRef, useState } from "react";
 import styles from "@/app/recuperar-senha/recovery.module.css";
@@ -267,7 +268,7 @@ export default function RecoveryExperience({ token, requestSent, initialContext 
       <div className={styles.background} aria-hidden="true"><span /><span /><span /></div>
       <header className={styles.topbar}>
         <Link href="/" className={styles.brandLink} aria-label="KlubeCash - página inicial">
-          <Image src="/assets/images/logolaranja.png" alt="KlubeCash" width={991} height={383} unoptimized priority />
+          <Image src={LOGO_LARANJA} alt="KlubeCash" width={LOGO_LARGURA} height={LOGO_ALTURA} unoptimized priority />
         </Link>
         <div className={styles.topbarActions}>
           <Link href="/login" className={styles.backLink}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6" /></svg><span>Voltar ao login</span></Link>
@@ -360,7 +361,7 @@ export default function RecoveryExperience({ token, requestSent, initialContext 
 
         <aside className={styles.storyPanel} aria-label="Informações de recuperação de senha">
           <div className={styles.storyContent}>
-            <Image src="/assets/images/logobranco.png" alt="KlubeCash" width={991} height={383} className={styles.whiteLogo} unoptimized priority />
+            <Image src={LOGO_BRANCO} alt="KlubeCash" width={LOGO_LARGURA} height={LOGO_ALTURA} className={styles.whiteLogo} unoptimized priority />
             <div className={styles.mascotSpotlight}>
               <Klubinho pose="aceno" size={205} className={styles.authKlubinho} priority />
               <div className={styles.mascotCopy}>

@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { LOGO_LARANJA, LOGO_LARGURA, LOGO_ALTURA } from "@/lib/brand";
 import Link from "next/link";
 import type { HomeContext } from "@/types/home";
 
@@ -11,11 +12,11 @@ export function Header({ authenticated, user, links }: HeaderProps) {
         <nav className="main-navigation" aria-label="Navegação principal">
           <Link href="/" className="brand-logo">
             <Image
-              src="/assets/images/logolaranja.png"
+              src={LOGO_LARANJA}
               alt="KlubeCash"
               className="logo-image"
-              width={791}
-              height={247}
+              width={LOGO_LARGURA}
+              height={LOGO_ALTURA}
               unoptimized
             />
           </Link>

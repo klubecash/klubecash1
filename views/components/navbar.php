@@ -569,7 +569,7 @@ $isFuncionario = $userType === 'funcionario';
             <a href="<?php echo $isLoggedIn ? ($isAdmin ? SITE_URL . '/views/admin/dashboard.php' : ($isStore || $isFuncionario ? SITE_URL . '/views/stores/dashboard.php' : SITE_URL . '/views/client/dashboard.php')) : SITE_URL; ?>" 
                class="navbar-brand-link" 
                aria-label="Ir para página inicial do Klube Cash">
-                <img src="<?php echo SITE_URL; ?>/assets/images/logolaranja.png" 
+                <img src="<?php echo SITE_URL; ?>/assets/images/logolaranja.png?v=20261129" 
                      alt="Logo Klube Cash" 
                      class="navbar-logo"
                      onerror="this.src='<?php echo SITE_URL; ?>/assets/images/icons/KlubeCashLOGO.ico'">

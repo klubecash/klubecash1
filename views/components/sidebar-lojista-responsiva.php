@@ -109,7 +109,7 @@ $itens_menu_principal = [
     <!-- Cabeçalho da Sidebar -->
     <div class="cabecalho-sidebar-lojista">
         <div class="container-logo-sidebar">
-            <img src="/assets/images/logobranco.png" alt="Klube Cash" class="logo-sidebar-lojista" width="42" height="42">
+            <img src="/assets/images/logobranco.png?v=20261129" alt="Klube Cash" class="logo-sidebar-lojista" width="42" height="42">
             <span class="texto-logo-sidebar">KlubeCash</span>
         </div>
 

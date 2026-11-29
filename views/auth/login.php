@@ -209,10 +209,10 @@ ob_end_flush();
                 <div class="welcome-content">
                     <div class="logo-container">
                         <img
-                            src="<?php echo rtrim(SITE_URL, '/'); ?>/assets/images/logobranco.png"
+                            src="<?php echo rtrim(SITE_URL, '/'); ?>/assets/images/logobranco.png?v=20261129"
                             alt="Klube Cash"
-                            width="991"
-                            height="383"
+                            width="660"
+                            height="231"
                         >
                     </div>
 
